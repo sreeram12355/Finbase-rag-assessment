@@ -1,0 +1,6 @@
+flask
+pypdf
+scikit-learn
+numpy
+requests
+gunicorn
